@@ -1,5 +1,3 @@
-<div align="center">
-
 # ⟁ QUANTUM SENTINEL AI // CHRONOS DEFENSE LAB
 
 **DEFENSIVE ANALYTICS · PQC EXPERIMENTS · IMMUTABLE-EVIDENCE CONCEPTS**
@@ -14,7 +12,6 @@
 
 **Assurance boundary:** CI validates the Python engine and TypeScript/Vite build. It does not establish FIPS certification, quantum resilience, production deployment, or enterprise security authorization.
 
-</div>
 
 ---
 
