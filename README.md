@@ -1,7 +1,20 @@
-# Quantum Sentinel AI (QSAI)
+<div align="center">
 
-### The Chronos Cyber Defense Platform
-*A proactive, adaptive, and future-proof quantum-resilient defense ecosystem leveraging symbiotic AI, Post-Quantum Cryptography (PQC), and immutable ledger anchoring.*
+# ⟁ QUANTUM SENTINEL AI // CHRONOS DEFENSE LAB
+
+**DEFENSIVE ANALYTICS · PQC EXPERIMENTS · IMMUTABLE-EVIDENCE CONCEPTS**
+
+[![CI](https://github.com/piyyy314/OmniSec-Sentinel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/piyyy314/OmniSec-Sentinel/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-16a34a.svg?style=for-the-badge)](LICENSE)
+[![Python 3.10–3.12](https://img.shields.io/badge/Python-3.10--3.12-3776ab.svg?style=for-the-badge&logo=python)](https://www.python.org/)
+[![React 19](https://img.shields.io/badge/React-19-61dafb.svg?style=for-the-badge&logo=react)](https://react.dev/)
+[![TypeScript 5.8](https://img.shields.io/badge/TypeScript-5.8-3178c6.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+
+*A research and engineering workspace combining a Python analysis core with a React operator interface for security and cryptographic experiments.*
+
+**Assurance boundary:** CI validates the Python engine and TypeScript/Vite build. It does not establish FIPS certification, quantum resilience, production deployment, or enterprise security authorization.
+
+</div>
 
 ---
 
